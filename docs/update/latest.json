@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "product": "barogeubun",
+  "version": "3.1.1",
+  "published": "2026-12-04",
+  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.1.1",
+  "downloads": [
+    {
+      "name": "barogeubun-3.1.1-windows-x64.zip",
+      "size": 165796120,
+      "sha256": "45558cf9fe85f219dde77a49770b9c6257f044fd695984f0c0a361c63ed8fdfd",
+      "urls": [
+        "https://github.com/barogeubun/barogeubun/releases/download/v3.1.1/barogeubun-3.1.1-windows-x64.zip"
+      ]
+    }
+  ],
+  "manifest": {
+    "product": "barogeubun",
+    "version": "3.1.1",
+    "published": "2026-12-04",
+    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.1.1",
+    "download": {
+      "name": "barogeubun-3.1.1-windows-x64.zip",
+      "size": 165796120,
+      "sha256": "45558cf9fe85f219dde77a49770b9c6257f044fd695984f0c0a361c63ed8fdfd",
+      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.1.1/barogeubun-3.1.1-windows-x64.zip"
+    },
+    "scriptChanged": true
+  },
+  "keyId": "dfd5180d83f1a618",
+  "signature": "GqNoJotvBQKP0GNGjd713c4G+k0KR1nDaFDPB3iP+NWlTA+AOBZuO5YwunaQhbgm1i2N9xsrAeHc3v6yVzp/CQ=="
+}
