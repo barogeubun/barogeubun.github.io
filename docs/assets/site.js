@@ -333,11 +333,25 @@
   // 스토어 버튼은 처음부터 '스토어 준비 중'(스크립트가 없어도 눌리지 않음). 게시 도구가 채운 주소(data-href)가 있으면 링크로 바꾼다.
   $$('a[data-store]').forEach(function (a) {
     var name = a.getAttribute('data-store'), href = a.getAttribute('data-href') || '';
+    // 12-07: 스토어 심사 중(data-pending="1")이면 Chrome 웹 스토어 주소로 연다. 같은 브라우저(웨일)에서 열리고 웨일도 그 확장을 설치할 수 있다.
+    // 승인되면 게시 설정의 EXTENSION_WHALE_PENDING을 비우고 다시 게시한다(publish/웨일_승인_뒤_되돌리기.cmd).
+    var viaChrome = false;
+    if (a.getAttribute('data-pending') === '1') {
+      var chromeHref = ($('a[data-store="Chrome"]') || a).getAttribute('data-href') || '';
+      if (name !== 'Chrome' && /^https:\/\//.test(chromeHref) && chromeHref.indexOf('{' + '{') < 0) { href = chromeHref; viaChrome = true; }
+      else href = '';
+    }
     if (/^https:\/\//.test(href) && href.indexOf('{' + '{') < 0) {
       a.setAttribute('href', href);
       ['role', 'tabindex', 'aria-disabled'].forEach(function (n) { a.removeAttribute(n); });
       a.classList.remove('download-soon');
       var state = $('.download-state', a);
+      if (viaChrome) {
+        a.setAttribute('data-via', 'Chrome');
+        if (state) state.textContent = 'Chrome 웹 스토어에서 설치';
+        a.setAttribute('aria-label', name + ' 확장 프로그램, 스토어 심사 중이라 Chrome 웹 스토어에서 설치하기');
+        return;
+      }
       if (state) state.textContent = '설치하기';
       a.setAttribute('aria-label', name + ' 확장 프로그램 설치하기');
       return;
@@ -361,11 +375,18 @@
       : /Edg\//.test(ua) ? 'Microsoft Edge'
       : /(SamsungBrowser|Chrome)\//.test(ua) ? 'Chrome' : '';
     var a = name && $('a[data-store="' + name + '"]');
+    // 12-07: 웨일 스토어가 아직 열리지 않았으면(주소 없음) 웨일에서도 설치되는 Chrome 웹 스토어 버튼을 진하게.
+    if (a && name === 'Whale' && a.classList.contains('download-soon')) a = $('a[data-store="Chrome"]');
     if (!a || a.classList.contains('download-soon')) return;
     a.classList.add('download-primary');
     var state = $('.download-state', a);
+    if (a.getAttribute('data-via') === 'Chrome') {
+      if (state) state.textContent = 'Chrome 웹 스토어에서 설치 · 지금 쓰는 브라우저';
+      a.setAttribute('aria-label', a.getAttribute('aria-label') + ', 지금 쓰는 브라우저');
+      return;
+    }
     if (state) state.textContent = '설치하기 · 지금 쓰는 브라우저';
-    a.setAttribute('aria-label', name + ' 확장 프로그램 설치하기, 지금 쓰는 브라우저');
+    a.setAttribute('aria-label', a.getAttribute('data-store') + ' 확장 프로그램 설치하기, 지금 쓰는 브라우저');
   })();
 
   /* ---------- 첫 화면 소개 영상: 소리 없이 자동 재생 ----------
