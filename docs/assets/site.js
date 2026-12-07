@@ -342,7 +342,13 @@
       a.setAttribute('aria-label', name + ' 확장 프로그램 설치하기');
       return;
     }
-    function notice(e) { e.preventDefault(); say(name + ' 확장 프로그램은 스토어 등록을 준비하고 있어요. 등록되면 이 버튼으로 바로 설치할 수 있어요.'); }
+    // 크롬 스토어가 열려 있으면 그쪽으로 안내한다(웨일·삼성 인터넷은 Chrome 웹 스토어 확장을 설치할 수 있다).
+    var chrome = $('a[data-store="Chrome"]');
+    var chromeReady = name !== 'Chrome' && chrome && /^https:\/\//.test(chrome.getAttribute('data-href') || '') && (chrome.getAttribute('data-href') || '').indexOf('{' + '{') < 0;
+    var text = chromeReady
+      ? name + ' 스토어는 아직 심사 중이에요. 그동안은 Chrome 웹 스토어 버튼으로 설치할 수 있어요.'
+      : name + ' 확장 프로그램은 스토어 등록을 준비하고 있어요. 등록되면 이 버튼으로 바로 설치할 수 있어요.';
+    function notice(e) { e.preventDefault(); say(text); }
     a.addEventListener('click', notice);
     a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') notice(e); });
   });
