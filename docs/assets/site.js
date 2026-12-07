@@ -353,6 +353,21 @@
     a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') notice(e); });
   });
 
+  // 12-07: 지금 쓰는 브라우저의 스토어 버튼만 PC 프로그램 버튼처럼 진하게 보인다(셋 중 하나만 설치하므로).
+  // 삼성 인터넷은 Chrome 웹 스토어 확장을 쓴다. 알 수 없는 브라우저나 아직 주소가 없는 스토어면 셋 다 그대로 둔다.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var name = /Whale\//.test(ua) ? 'Whale'
+      : /Edg\//.test(ua) ? 'Microsoft Edge'
+      : /(SamsungBrowser|Chrome)\//.test(ua) ? 'Chrome' : '';
+    var a = name && $('a[data-store="' + name + '"]');
+    if (!a || a.classList.contains('download-soon')) return;
+    a.classList.add('download-primary');
+    var state = $('.download-state', a);
+    if (state) state.textContent = '설치하기 · 지금 쓰는 브라우저';
+    a.setAttribute('aria-label', name + ' 확장 프로그램 설치하기, 지금 쓰는 브라우저');
+  })();
+
   /* ---------- 첫 화면 소개 영상: 소리 없이 자동 재생 ----------
      화면에 보이는 동안만 소리 없이 재생하고, 나가면 멈춘다(소리는 조절 막대에서 켠다).
      움직임 줄이기·데이터 절약 모드, 좁은 화면이면 자동 재생하지 않는다. 사람이 직접 멈추거나 재생하면 그 뒤로는 손대지 않는다. */

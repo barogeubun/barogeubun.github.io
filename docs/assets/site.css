@@ -726,6 +726,7 @@ a.download-soon { cursor: not-allowed; }
 /* 넓은 가상 화면: 추천 버튼과 설명 창이 있는 오른쪽을 크게(왼쪽은 틀 밖으로) */
 
 .download-store.download-soon { border-color: var(--s-border); background: var(--s-surface); color: var(--s-text-secondary); }
+.download-store.download-primary { background: var(--s-text); color: var(--s-panel); border-color: var(--s-text); }
 
 /* 다 보이게 맞춘 그림(16:10 가상 화면·확대 그림): 틀 밖으로 흘리지 않는다 */
 .frame-shot-img.fit { left: 6%; width: 88%; }
