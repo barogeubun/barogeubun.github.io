@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "product": "barogeubun",
-  "version": "3.2.2",
-  "published": "2026-12-07",
-  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.2.2",
+  "version": "3.3.4",
+  "published": "2026-12-11",
+  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.4",
   "downloads": [
     {
-      "name": "barogeubun-3.2.2-windows-x64.zip",
-      "size": 165830331,
-      "sha256": "898d67436c2ce8e178c3b20560c778f081097d748ed565ad31014c729c27618a",
+      "name": "barogeubun-3.3.4-windows-x64.zip",
+      "size": 165138000,
+      "sha256": "e00d22599c4550ac1d800176b300c232a87ef6ae560b01ffeb005a64865aacfa",
       "urls": [
-        "https://github.com/barogeubun/barogeubun/releases/download/v3.2.2/barogeubun-3.2.2-windows-x64.zip"
+        "https://github.com/barogeubun/barogeubun/releases/download/v3.3.4/barogeubun-3.3.4-windows-x64.zip"
       ]
     }
   ],
   "manifest": {
     "product": "barogeubun",
-    "version": "3.2.2",
-    "published": "2026-12-07",
-    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.2.2",
+    "version": "3.3.4",
+    "published": "2026-12-11",
+    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.4",
     "download": {
-      "name": "barogeubun-3.2.2-windows-x64.zip",
-      "size": 165830331,
-      "sha256": "898d67436c2ce8e178c3b20560c778f081097d748ed565ad31014c729c27618a",
-      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.2.2/barogeubun-3.2.2-windows-x64.zip"
+      "name": "barogeubun-3.3.4-windows-x64.zip",
+      "size": 165138000,
+      "sha256": "e00d22599c4550ac1d800176b300c232a87ef6ae560b01ffeb005a64865aacfa",
+      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.3.4/barogeubun-3.3.4-windows-x64.zip"
     },
     "scriptChanged": true
   },
   "keyId": "dfd5180d83f1a618",
-  "signature": "gLHexCxj/7LBhhVFt3P7wIET+71hB5BotBm5TB7+K9mu5a31TGtjTtX/CNVmXoKUBaxNrLvyM2pnGlSlKuyaDw=="
+  "signature": "zDAfvIzlcFAdve7NCIimc/kXKiekygfabofZ6e1DKA057jfyOCSSZCTP3820Areuy/5RHD9NmaLHYpKfWM0DDA=="
 }
