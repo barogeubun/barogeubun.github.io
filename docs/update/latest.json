@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "product": "barogeubun",
-  "version": "3.3.6",
+  "version": "3.3.7",
   "published": "2026-12-16",
-  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.6",
+  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.7",
   "downloads": [
     {
-      "name": "barogeubun-3.3.6-windows-x64.zip",
-      "size": 165240689,
-      "sha256": "24428711524e678a89ed3ec96b8f3156240a4d010bdfb17c65ac9484a9df1667",
+      "name": "barogeubun-3.3.7-windows-x64.zip",
+      "size": 165239379,
+      "sha256": "e8f956fcf9ab955bd71864585c0dc40014df59484d573145754fc76fe6cbeb8b",
       "urls": [
-        "https://github.com/barogeubun/barogeubun/releases/download/v3.3.6/barogeubun-3.3.6-windows-x64.zip"
+        "https://github.com/barogeubun/barogeubun/releases/download/v3.3.7/barogeubun-3.3.7-windows-x64.zip"
       ]
     }
   ],
   "manifest": {
     "product": "barogeubun",
-    "version": "3.3.6",
+    "version": "3.3.7",
     "published": "2026-12-16",
-    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.6",
+    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.7",
     "download": {
-      "name": "barogeubun-3.3.6-windows-x64.zip",
-      "size": 165240689,
-      "sha256": "24428711524e678a89ed3ec96b8f3156240a4d010bdfb17c65ac9484a9df1667",
-      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.3.6/barogeubun-3.3.6-windows-x64.zip"
+      "name": "barogeubun-3.3.7-windows-x64.zip",
+      "size": 165239379,
+      "sha256": "e8f956fcf9ab955bd71864585c0dc40014df59484d573145754fc76fe6cbeb8b",
+      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.3.7/barogeubun-3.3.7-windows-x64.zip"
     },
-    "scriptChanged": true
+    "scriptChanged": false
   },
   "keyId": "dfd5180d83f1a618",
-  "signature": "WeNK5aIq66WUFFX153S1bnPZfr4uEnzkfaXQQLVMzRyImcMsUbX/v3NphrQDkM8UA5jW8+JsFnhXV2yycqQPBA=="
+  "signature": "TA2vJkauN/0aevrmoIV2Nvzv+yk5yncY3bWzLbQLrt0pJ14nJC5K0Cp9BqxuvxWxjZDqOhSZg9uRtGZ3qFGwBQ=="
 }
