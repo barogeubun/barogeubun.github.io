@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "product": "barogeubun",
-  "version": "3.3.5",
-  "published": "2026-12-14",
-  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.5",
+  "version": "3.3.6",
+  "published": "2026-12-16",
+  "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.6",
   "downloads": [
     {
-      "name": "barogeubun-3.3.5-windows-x64.zip",
-      "size": 165890452,
-      "sha256": "1598bfd1af6b8ca2ece4d3670a61a620ac847a8d323c79450e12315bd906cec7",
+      "name": "barogeubun-3.3.6-windows-x64.zip",
+      "size": 165240689,
+      "sha256": "24428711524e678a89ed3ec96b8f3156240a4d010bdfb17c65ac9484a9df1667",
       "urls": [
-        "https://github.com/barogeubun/barogeubun/releases/download/v3.3.5/barogeubun-3.3.5-windows-x64.zip"
+        "https://github.com/barogeubun/barogeubun/releases/download/v3.3.6/barogeubun-3.3.6-windows-x64.zip"
       ]
     }
   ],
   "manifest": {
     "product": "barogeubun",
-    "version": "3.3.5",
-    "published": "2026-12-14",
-    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.5",
+    "version": "3.3.6",
+    "published": "2026-12-16",
+    "notes_url": "https://github.com/barogeubun/barogeubun/releases/tag/v3.3.6",
     "download": {
-      "name": "barogeubun-3.3.5-windows-x64.zip",
-      "size": 165890452,
-      "sha256": "1598bfd1af6b8ca2ece4d3670a61a620ac847a8d323c79450e12315bd906cec7",
-      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.3.5/barogeubun-3.3.5-windows-x64.zip"
+      "name": "barogeubun-3.3.6-windows-x64.zip",
+      "size": 165240689,
+      "sha256": "24428711524e678a89ed3ec96b8f3156240a4d010bdfb17c65ac9484a9df1667",
+      "url": "https://github.com/barogeubun/barogeubun/releases/download/v3.3.6/barogeubun-3.3.6-windows-x64.zip"
     },
-    "scriptChanged": false
+    "scriptChanged": true
   },
   "keyId": "dfd5180d83f1a618",
-  "signature": "JmfGh4TtvciP/PFBzrWlV7HK7TWF6dWLnu+THACXacmmuh/xjpNx6m1XRXmNPoNoUjer/ay3qtTenFijcEiZAQ=="
+  "signature": "WeNK5aIq66WUFFX153S1bnPZfr4uEnzkfaXQQLVMzRyImcMsUbX/v3NphrQDkM8UA5jW8+JsFnhXV2yycqQPBA=="
 }
